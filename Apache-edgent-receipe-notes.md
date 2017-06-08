@@ -99,3 +99,10 @@ auth-token = <authtoken>
 Save that information into a file called `device.cfg`.
 
 
+##### Create the application
+
+
+#### Run the application
+
+#### See the data in the IoT platform
+
