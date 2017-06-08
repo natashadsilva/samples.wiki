@@ -5,8 +5,10 @@ First, install PI4J:
 ` $ curl -s get.pi4j.com | sudo bash`
 
 Then, add this to your bashrc file so it is always set:
-```$ export PI4J_LIB=/opt/pi4j/lib/
-echo "export PI4J_LIB=/opt/pi4j/lib/" >> ~/.bashrc```
+```
+$ export PI4J_LIB=/opt/pi4j/lib/
+$ echo "export PI4J_LIB=/opt/pi4j/lib/" >> ~/.bashrc
+```
 
 ### Download Edgent
 
@@ -17,8 +19,10 @@ echo "export PI4J_LIB=/opt/pi4j/lib/" >> ~/.bashrc```
 2. Unpack the downloaded bundle:
     `tar zxvf apache-edgent-X.X.X-incubating-XXX.tgz`
 3. Set EDGENT Home to <edgent dir>/java8:
-```$export EDGENT=<edgent_dir>/java8
-$ echo "export EDGENT=<edgent_dir>/java8" >> ~/.bashrc```
+```
+$ export EDGENT=<edgent_dir>/java8
+$ echo "export EDGENT=<edgent_dir>/java8" >> ~/.bashrc
+``
 
 *Build from source*
 
