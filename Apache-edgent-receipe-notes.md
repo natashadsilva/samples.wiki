@@ -24,7 +24,7 @@ export EDGENT=<edgent_dir>/java8
 echo "export EDGENT=<edgent_dir>/java8" >> ~/.bashrc
 ```
 
-*Build from source*
+Or, *Download and build from source*
 
 Visit the [Edgent getting started page](http://edgent.apache.org/docs/edgent-getting-started) for the latest instructions on downloading and building Edgent from source.
 
