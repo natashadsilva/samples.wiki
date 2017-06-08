@@ -60,7 +60,8 @@ public class SimulatedRangeSensor implements Supplier<Double> {
       @Override
       public Double get() {
        // TODO Auto-generated method stub
-      return null;
+           Double distance = 20 + rand.nextDouble() * 20 ;
+           return distance;
       }
 
 }
