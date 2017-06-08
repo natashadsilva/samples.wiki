@@ -22,7 +22,7 @@ echo "export PI4J_LIB=/opt/pi4j/lib/" >> ~/.bashrc
 ```
 export EDGENT=<edgent_dir>/java8
 echo "export EDGENT=<edgent_dir>/java8" >> ~/.bashrc
-``
+```
 
 *Build from source*
 
